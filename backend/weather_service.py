@@ -9,6 +9,9 @@ import os
 import time
 from datetime import datetime, timezone
 from typing import Optional, Dict
+from dotenv import load_dotenv
+
+load_dotenv()
 
 class WeatherService:
     def __init__(self, api_key: Optional[str] = None, city: str = "Darbhanga"):

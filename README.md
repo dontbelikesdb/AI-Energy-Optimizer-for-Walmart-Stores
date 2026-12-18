@@ -54,7 +54,7 @@ python backend\data_simulation.py
 ```
 This should create `simulated_energy.csv` in the project root.
 
-3) Set your OpenWeatherMap API key (optional but recommended).
+3) Set your OpenWeatherMap API key (optional but recommended). For local use, copy `.env.example` to `.env` and replace the placeholder. `.env` is ignored by Git. The app loads it automatically.
 ```powershell
 $env:OWM_API_KEY = "YOUR_OPENWEATHERMAP_KEY"
 ```
@@ -63,6 +63,8 @@ Alternatively for Streamlit, you can use secrets: create a `.streamlit\secrets.t
 [weather]
 OWM_API_KEY = "YOUR_OPENWEATHERMAP_KEY"
 ```
+
+Never commit `.env` or `.streamlit/secrets.toml`. If a key was committed or pushed, revoke it and create a replacement; removing the file in a later commit does not erase it from Git history.
 
 4) Start the backend API (Terminal 1):
 ```powershell
